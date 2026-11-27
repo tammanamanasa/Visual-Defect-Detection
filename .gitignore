@@ -1,0 +1,26 @@
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# IDE files
+.idea/
+
+# Model outputs
+outputs/
+src/outputs/
+
+# Dataset
+dataset/
+src/datasets/
+
+# Checkpoints and model files
+*.ckpt
+*.pth
+*.pt
+
+# System files
+.DS_Store
+Thumbs.db
